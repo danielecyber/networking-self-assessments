@@ -1,13 +1,13 @@
-# CompTIA Network+ N10-009 — Cumulative Retrieval Assessment
+# 🧠 CompTIA Network+ N10-009 — Cumulative Retrieval Assessment
 
-**Date:** September 3, 2026  
-**Score:** 29/30 — 96.7%  
-**Assessment Type:** Cumulative Retrieval Test  
-**Status:** Strong Pass
+**📅 Date:** September 3, 2026  
+**🎯 Score:** 29/30 — 96.7%  
+**🧪 Assessment Type:** Cumulative Retrieval Test  
+**✅ Status:** Strong Pass
 
 ---
 
-## Topics Covered
+## 📚 Topics Covered
 
 - OSI Model
 - Network devices and functions
@@ -41,21 +41,17 @@
 
 ---
 
-## Result
+## 📊 Result
 
 **29 correct answers out of 30**
 
 **Final Score: 96.7%**
 
-This assessment used mixed retrieval questions across previously studied Professor Messer Network+ N10-009 topics.
-
-The objective was to test retention, discrimination between similar concepts, and troubleshooting logic rather than simple memorization.
-
 ---
 
-## Error Log
+## ❌ Error Log
 
-### TCP Three-Way Handshake
+### 🔁 TCP Three-Way Handshake
 
 Scenario:
 
@@ -71,7 +67,7 @@ Correct answer:
 
 `12001`
 
-### Why
+### 🛠 Why
 
 A TCP SYN consumes one sequence number.
 
@@ -81,9 +77,7 @@ Therefore:
 
 ---
 
-## Previously Weak Concepts Successfully Retrieved
-
-The following concepts had caused previous confusion but were answered correctly during this assessment:
+## ✅ Previously Weak Concepts Successfully Retrieved
 
 - SMB → TCP 445
 - Microsoft SQL Server → TCP 1433
@@ -98,7 +92,7 @@ The following concepts had caused previous confusion but were answered correctly
 
 ---
 
-## Next Step
+## 🚀 Next Step
 
 Continue the Professor Messer CompTIA Network+ N10-009 course.
 
